@@ -1,0 +1,15 @@
+# Maven build output
+/target/
+
+# NetBeans specific files
+/nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+*.log
